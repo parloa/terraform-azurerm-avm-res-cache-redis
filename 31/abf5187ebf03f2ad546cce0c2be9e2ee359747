@@ -1,0 +1,14 @@
+.pops/manifest.yaml
+  h_7161de38dad153 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "31abf5187ebf03f2ad546cce0c2be9e2ee359747",
+  "prompts": {},
+  "humans": {
+    "h_7161de38dad153": {
+      "author": "Christian Burgas <141131362+cburgas-parloa@users.noreply.github.com>"
+    }
+  }
+}
