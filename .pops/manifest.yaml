@@ -5,4 +5,4 @@ metadata:
   team: infrastructure-platform
   lifecycle: production
 spec:
-  type: service
+  type: library
